@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local caches (shared copy: /home/shrra-ung/share/dp2_palermo_cache)
+data/
